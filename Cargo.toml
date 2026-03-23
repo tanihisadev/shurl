@@ -3,6 +3,10 @@ name = "shurl"
 version = "0.1.0"
 edition = "2024"
 
+[lib]
+name = "shurl"
+path = "src/lib.rs"
+
 [dependencies]
 clap = { version = "4", features = ["derive"] }
 reqwest = { version = "0.12", features = ["blocking", "json"] }
