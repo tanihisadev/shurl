@@ -3,6 +3,10 @@ name = "shurl"
 version = "0.1.0"
 edition = "2024"
 
+[[bin]]
+name = "shurl"
+path = "src/main.rs"
+
 [lib]
 name = "shurl"
 path = "src/lib.rs"
